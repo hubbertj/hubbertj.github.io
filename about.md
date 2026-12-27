@@ -1,98 +1,92 @@
 ---
 layout: page
 title: About
-extraTitle: Who I Be
 permalink: /about/
+description: "About Jerum Hubbert — Senior AI Engineer, Software Architect, Founder of Qorksoft LLC, creator of Lake of Tears, Penn State M.S. in AI candidate, and US Navy Veteran."
 ---
 
-Who is <b>Jerum Hubbert</b>? This site tells the world who I am, what I care about, and how I think.
-It is a place to capture my perspective on business, technology, and the craft of engineering.
-I share my thoughts openly — feel free to quote or reference anything here.
+I'm **Jerum Hubbert** — a Senior AI Engineer, Full Stack Software Architect, founder of [Qorksoft LLC](https://www.qorksoft.com), and creator of [Lake of Tears](https://thelakeoftears.com). Based in the Philadelphia area, I spend my time building production AI systems, agentic workflows, and self-hosted data infrastructure that hold up under real enterprise constraints.
 
-## Professional Summary
+Before software engineering, I served in the **United States Navy** (2001–2005) as an Electronic Technician maintaining radar, RF, and tactical shipboard communications. That background still shapes how I engineer today: design for reliability under pressure, keep operational boundaries clean, and leave systems easier to maintain than you found them.
 
-Innovative AI Engineer with 15+ years of full-stack development experience, specializing in enterprise AI solutions, conversational AI, and intelligent agent development. Expert in transforming complex business requirements into production-ready AI applications using AWS Bedrock, LLMs, and modern ML frameworks.
+Beyond engineering, I consider myself a few things first: a **Father**, a lifelong **Learner**, a **Builder**, and a **Technologist** who believes craftsmanship matters.
 
-I consider myself many things:
-* First and foremost a `Father`
-* Learner
-* Philosopher
-* Creator
-* Technologist
-* Engineer
+## What I'm Focused On Now
 
-## Key Achievements
-
-🎯 **AI Innovation**: Deployed 15+ enterprise AI solutions with average 40% efficiency improvements  
-🚀 **Leadership**: Led cross-functional teams of 2-8 engineers across multiple high-impact AI projects  
-🏆 **Enterprise Success**: Delivered AI solutions for Fortune 500 companies (MGM, Walmart, Optum)  
-⚡ **Scale**: Architected AI systems processing 1M+ daily transactions with 99.9% uptime  
-🔒 **Security**: Perfect security record implementing AI solutions in regulated industries
+- **Enterprise AI Contracting via [Qorksoft LLC](https://www.qorksoft.com):** Partnering with startups, software agencies, and enterprise teams on custom AI agents, Model Context Protocol (MCP) tool servers, LLM evaluation pipelines, and cloud architecture.
+- **Open-Source Data Infrastructure ([Lake of Tears](https://thelakeoftears.com)):** Building and expanding an open-source, self-hosted Databricks alternative combining Apache Iceberg, DuckDB, MinIO S3, Airflow, Superset, and multi-provider AI semantic search on Kubernetes.
+- **Graduate AI Research at Penn State:** Pursuing an **M.S. in Artificial Intelligence (AI Engineering Option)** at Pennsylvania State University (4.0 GPA), studying Deep Learning, Natural Language Processing, Applied Statistics, and Predictive Analytics.
 
 ## Technical Expertise
 
 <table class="tech-table">
   <tr>
-    <td class="tech-category">AI/ML</td>
-    <td>AWS Bedrock, OpenAI GPT, Azure AI, LibreChat, LangChain, Prompt Engineering, NLP, Custom LLM Fine-tuning</td>
+    <td class="tech-category">AI &amp; Agentic Systems</td>
+    <td>Anthropic Claude (API, Tool Use, Bedrock, Vertex AI), Claude Code, Model Context Protocol (MCP, FastMCP), LangChain / LangGraph, RAG, Prompt &amp; Model Evaluation, Automated Rubrics, Azure AI Foundry, AWS Bedrock, Azure OpenAI, Google Vertex AI, Ollama / vLLM.</td>
   </tr>
   <tr>
-    <td class="tech-category">Cloud</td>
-    <td>AWS (Bedrock, Lambda, S3, EC2, SageMaker), Azure (AI Services, Functions, DevOps), GCP (AI Platform)</td>
+    <td class="tech-category">Full Stack &amp; Backend</td>
+    <td>Python (FastAPI, AsyncIO, Pydantic, pytest), TypeScript, JavaScript, Node.js, React, Angular, Java (Spring Boot, JUnit), RESTful Microservices, GraphQL, OpenAPI / Swagger.</td>
   </tr>
   <tr>
-    <td class="tech-category">Languages</td>
-    <td>Python, JavaScript/TypeScript, Java, Node.js</td>
+    <td class="tech-category">Data &amp; Lakehouses</td>
+    <td>Lake of Tears, Apache Iceberg, DuckDB (and DuckDB VSS), Databricks (PySpark, Delta Lake), MinIO / S3, Apache Airflow, Apache Superset, PostgreSQL (pgvector), MySQL, Oracle, Redis, Elasticsearch.</td>
   </tr>
   <tr>
-    <td class="tech-category">Frameworks</td>
-    <td>React, Vue.js, Angular, Spring Boot, Express.js, Docker, Kubernetes</td>
-  </tr>
-  <tr>
-    <td class="tech-category">Databases</td>
-    <td>PostgreSQL, MongoDB, MySQL, Redis, Elasticsearch</td>
+    <td class="tech-category">Cloud, Ops &amp; Security</td>
+    <td>AWS (Bedrock, EKS, Lambda, S3), Microsoft Azure (AI Foundry, Functions, DevOps), GCP (Vertex AI, GKE), Docker, Kubernetes, Helm, GitHub Actions, Jenkins, OAuth2 / JWT / Okta, SAML, HIPAA / EDI.</td>
   </tr>
 </table>
 
-## Education & Certifications
+## Education, Certifications &amp; Clearances
 
 <table class="info-table">
   <tr>
     <td class="info-category">Education</td>
     <td>
-      <div class="info-item">Bachelor of Science, Computer Science | Regis University</div>
-      <div class="info-item">Bachelor of Science, Information Technology (Software Engineering) | University of Phoenix</div>
-      <div class="info-item">Associates, Electronics | US Navy Electronic "A" School</div>
+      <div class="info-item"><strong>M.S. in Artificial Intelligence (AI Engineering Option)</strong> &middot; Pennsylvania State University &middot; Jan 2026 – Dec 2027 (In Progress, 4.0 GPA)</div>
+      <div class="info-item"><strong>B.S. in Computer Science</strong> &middot; Regis University &middot; 2013 – 2022</div>
+      <div class="info-item"><strong>B.S. in Information Technology (Software Engineering)</strong> &middot; University of Phoenix &middot; 2004 – 2010</div>
+      <div class="info-item"><strong>A.S. in Electronics</strong> &middot; U.S. Navy Electronic &ldquo;A&rdquo; School &middot; 2001 – 2005</div>
     </td>
   </tr>
   <tr>
     <td class="info-category">Certifications</td>
     <td>
-      <div class="info-item">AWS Certified Solutions Architect – Associate</div>
-      <div class="info-item">CompTIA Network+ | CompTIA A+</div>
+      <div class="info-item"><strong>Anthropic Claude Certified Architect</strong> – Foundations Early Adopter (Issued Mar 2026)</div>
+      <div class="info-item"><strong>AWS Certified Solutions Architect</strong> – Associate</div>
+      <div class="info-item">CompTIA Network+ &middot; CompTIA A+</div>
     </td>
   </tr>
   <tr>
-    <td class="info-category">Security Clearances</td>
+    <td class="info-category">Clearance &amp; Service</td>
     <td>
-      <div class="info-item">Public Trust Clearance (2024) | Secret Clearance (2002)</div>
+      <div class="info-item"><strong>Active Federal Public Trust Clearance</strong> (2024 &middot; USAC &amp; USPS federal engagements)</div>
+      <div class="info-item"><strong>U.S. Navy Veteran</strong> &middot; Electronic Technician (2001 – 2005 &middot; Secret Clearance, 2002)</div>
     </td>
   </tr>
 </table>
 
-Quotes to live by:
-------
+## Guiding Principles
 
-> Anything worth doing is worth doing right.
-> - Hunter S. Thompson
+> Anything worth doing is worth doing right.  
+> — Hunter S. Thompson
 
-Do the best job you can. Technologists should never aim for the minimum; we should strive for solutions
-that are well‑crafted, maintainable, and respectful of the people who depend on them.
+Technologists shouldn't aim for the bare minimum that survives a demo. Software should be well-crafted, testable, observable, and respectful of the people who rely on it in production.
 
-> Genius is 1% inspiration and 99% perspiration.
-> - Albert Einstein
+> Genius is 1% inspiration and 99% perspiration.  
+> — Albert Einstein
 
-I love this quote because everyone considers Albert Einstein “smart” and a genius, yet from his own words
-“smart” and “not smart” are illusions. There is training, there is repetition, and there is the 1% spark.
-When someone is called “gifted,” is that magic — or is it the compound effect of years of focused effort?
-  
+Consistency beats mystique. Good engineering is the compound effect of deliberate study, disciplined debugging, and showing up every day to sharpen the craft.
+
+<div class="cta-banner" style="margin-top: 2.5rem;">
+  <h2>Interested in working together?</h2>
+  <p>
+    Reach out through Qorksoft LLC for consulting, fractional AI engineering, or Lake of Tears deployments, or connect directly on LinkedIn and GitHub.
+  </p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="https://www.qorksoft.com/#contact" target="_blank" rel="noopener noreferrer">Work With Me via Qorksoft &#8599;</a>
+    <a class="btn btn-secondary" href="mailto:hubbertj@gmail.com">hubbertj@gmail.com</a>
+    <a class="btn btn-secondary" href="https://www.linkedin.com/in/jerumhubbert" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+  </div>
+</div>

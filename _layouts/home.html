@@ -3,79 +3,244 @@ layout: default
 ---
 
 <div class="home">
-  <section class="home-hero">
-    <div>
-      <p class="pill">Lead Senior AI Engineer · 15+ Years Experience</p>
-      <h1 class="home-hero-title">
-        Jerum Hubbert
-      </h1>
-      <p class="home-hero-subtitle">
-        Specializing in enterprise AI solutions, conversational AI, and intelligent agent development. Transforming complex business requirements into production-ready AI applications.
-      </p>
 
-      <div class="home-hero-meta">
-        <span class="pill">Father</span>
-        <span class="pill">Learner</span>
-        <span class="pill">Philosopher</span>
-        <span class="pill">Creator</span>
-        <span class="pill pill-navy">
-          <span class="navy-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="14" height="14" focusable="false" role="img">
-              <path fill="currentColor" d="M12 2c.6 0 1 .4 1 1v4.2l2.1 1.4c.3.2.4.6.2.9l-.6 1c-.2.3-.6.4-.9.2L13 11.2V18h2.4c1.8 0 3.2 1.4 3.2 3.2V22c0 .6-.4 1-1 1-.5 0-.9-.4-.9-1v-.8c0-.8-.6-1.4-1.4-1.4h-2.9c-.3 1.4-1.5 2.5-2.9 2.5s-2.6-1.1-2.9-2.5H8.7c-.8 0-1.4.6-1.4 1.4V22c0 .6-.4 1-1 1-.6 0-1-.4-1-1v-.8C5.3 19.4 6.7 18 8.5 18H11V3c0-.6.4-1 1-1Zm0 18.8c.7 0 1.3-.5 1.4-1.2h-2.8c.1.7.7 1.2 1.4 1.2Z"/>
-            </svg>
-          </span>
-          US Navy Veteran
-        </span>
+  <!-- HERO -->
+  <section class="home-section hero-shell" aria-label="Introduction">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Available for Select AI Engineering &amp; Advisory &middot; Qorksoft LLC</span>
+        </div>
+
+        <h1 class="hero-title">
+          Production AI Systems, <span class="hero-gradient">Agents &amp; Self-Hosted Lakehouses.</span>
+        </h1>
+
+        <p class="hero-lead">
+          I'm <strong>Jerum Hubbert</strong> — a Senior AI Engineer, Full Stack Software Architect, and founder of <a href="{{ site.qorksoft_url }}" target="_blank" rel="noopener noreferrer">Qorksoft</a>. With 15+ years shipping regulated enterprise software, I help teams move past fragile LLM demos into tested, observable production AI systems and ownable data infrastructure.
+        </p>
+
+        <div class="hero-credentials">
+          <span>Anthropic Claude Certified Architect</span>
+          <span>&middot;</span>
+          <span>M.S. in AI, Penn State (4.0 GPA)</span>
+          <span>&middot;</span>
+          <span>Federal Public Trust Clearance</span>
+          <span>&middot;</span>
+          <span class="hero-cred-accent">US Navy Veteran</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="{{ site.qorksoft_url }}/#contact" target="_blank" rel="noopener noreferrer">Hire via Qorksoft &#8599;</a>
+          <a class="btn btn-teal" href="#lake-of-tears">Explore Lake of Tears</a>
+          <a class="btn btn-secondary" href="{{ "/services/" | relative_url }}">Services</a>
+        </div>
       </div>
 
-      <div class="home-hero-actions">
-        <a class="button button-primary" href="{{ "/about/" | relative_url }}">About me</a>
-        <a class="button button-ghost" href="{{ "/projects/" | relative_url }}">Projects</a>
+      <aside class="hero-profile-card">
+        <div class="hero-portrait-wrap">
+          <img src="{{ "/images/jerum-profile.jpg" | relative_url }}" alt="Jerum Hubbert" class="hero-portrait">
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-value">15+ Years</span>
+            <span class="hero-stat-label">Production SWE &amp; Cloud</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-value">4.0 GPA</span>
+            <span class="hero-stat-label">Penn State M.S. in AI</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-value">Qorksoft</span>
+            <span class="hero-stat-label">AI Engineering Firm</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-value">Lake of Tears</span>
+            <span class="hero-stat-label">Open-Source Lakehouse</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- QORKSOFT & SERVICES -->
+  <section class="home-section" id="consulting" aria-label="Consulting and Services">
+    <div class="section-header">
+      <div>
+        <div class="eyebrow">Contracting &amp; Fractional Engineering</div>
+        <h2>How I Help Teams Ship</h2>
+        <p class="section-subtitle">
+          All independent consulting, custom AI builds, and advisory engagements are delivered through my firm, Qorksoft LLC — structured cleanly for startups, boutique dev agencies, and enterprise teams.
+        </p>
+      </div>
+      <a class="btn btn-secondary" href="{{ "/services/" | relative_url }}">View Full Scope &amp; Models &rarr;</a>
+    </div>
+
+    <div class="qorksoft-banner">
+      <div>
+        <div class="eyebrow">Contracting Company &middot; Enterprise AI Deployment</div>
+        <h3>Qorksoft LLC — Enterprise AI, From Strategy To Deployment</h3>
+        <p>
+          Whether you need a production multi-agent workflow wired into your internal APIs, an MCP server ecosystem, a Databricks-alternative lakehouse running on your own Kubernetes cluster, or a senior fractional AI architect for 10–20 hours a week, Qorksoft provides direct principal-level execution with zero agency fluff.
+        </p>
+      </div>
+      <div class="qorksoft-actions">
+        <a class="btn btn-primary" href="{{ site.qorksoft_url }}" target="_blank" rel="noopener noreferrer">Visit Qorksoft.com &#8599;</a>
+        <a class="btn btn-secondary" href="mailto:{{ site.qorksoft_email }}">Email {{ site.qorksoft_email }}</a>
       </div>
     </div>
 
-    <aside class="home-hero-aside">
-      <div class="home-hero-image-wrapper">
-        <img src="{{ "/images/profile-2.png" | relative_url }}" alt="Jerum Hubbert" class="home-hero-image">
-      </div>
-      <div class="home-hero-card">
-        <h3>Currently</h3>
+    <div class="card-grid-2">
+      <article class="card">
+        <div class="card-kicker">Agents &amp; Tooling</div>
+        <h3>Custom AI Agents &amp; MCP Servers</h3>
         <p>
-          Lead Senior AI Engineer at <strong>bluefoxlab.ai</strong>, designing end-to-end AI systems leveraging AWS Bedrock and LLM technologies for Fortune 500 clients.
+          Production multi-model agent workflows on Anthropic Claude, AWS Bedrock, Azure AI Foundry, and Vertex AI, backed by containerized Python MCP / FastMCP servers connected securely to Jira, SharePoint, Slack, databases, and internal APIs.
         </p>
-        <small>
-          Deployed 15+ enterprise AI solutions with 40% average efficiency improvements.
-        </small>
-      </div>
-    </aside>
+        <div class="card-meta">Python &middot; FastAPI &middot; FastMCP &middot; Claude &middot; LangGraph</div>
+      </article>
+
+      <article class="card">
+        <div class="card-kicker card-kicker-teal">Data &amp; Lakehouse</div>
+        <h3>Self-Hosted Data Lakehouses &amp; RAG</h3>
+        <p>
+          Turnkey deployment and customization of Lake of Tears on your Kubernetes cluster — Apache Iceberg tables, DuckDB analytics, MinIO S3 storage, Airflow pipelines, Superset BI, and grounded semantic RAG search without SaaS lock-in.
+        </p>
+        <div class="card-meta">Lake of Tears &middot; Apache Iceberg &middot; DuckDB &middot; Kubernetes &middot; Helm</div>
+      </article>
+
+      <article class="card">
+        <div class="card-kicker">Reliability &amp; Quality</div>
+        <h3>LLM Evaluation &amp; Production Hardening</h3>
+        <p>
+          Convert fragile prototypes into dependable software with structured prompt and output evaluation suites, automated rubrics, guardrails, latency and token-cost optimization, and full-stack TypeScript/Python delivery.
+        </p>
+        <div class="card-meta">Evals &middot; Automated Rubrics &middot; pytest &middot; Observability &middot; CI/CD</div>
+      </article>
+
+      <article class="card">
+        <div class="card-kicker">Fractional &amp; White-Label</div>
+        <h3>Fractional AI Architect (10–20 hrs/wk)</h3>
+        <p>
+          Hands-on architecture, PR/code reviews, system design, and rapid MVP shipping for seed-to-Series A startups or software consultancies that need senior AI engineering capacity without a full-time executive hire.
+        </p>
+        <div class="card-meta">Architecture &middot; Code Review &middot; Rapid MVPs &middot; 1099 / Corp-to-Corp</div>
+      </article>
+    </div>
   </section>
 
-  <section class="home-service" aria-label="Military service">
-    <div class="home-service-card">
-      <div class="home-service-title">
-        <span class="navy-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="16" height="16" focusable="false" role="img">
-            <path fill="currentColor" d="M12 2c.6 0 1 .4 1 1v4.2l2.1 1.4c.3.2.4.6.2.9l-.6 1c-.2.3-.6.4-.9.2L13 11.2V18h2.4c1.8 0 3.2 1.4 3.2 3.2V22c0 .6-.4 1-1 1-.5 0-.9-.4-.9-1v-.8c0-.8-.6-1.4-1.4-1.4h-2.9c-.3 1.4-1.5 2.5-2.9 2.5s-2.6-1.1-2.9-2.5H8.7c-.8 0-1.4.6-1.4 1.4V22c0 .6-.4 1-1 1-.6 0-1-.4-1-1v-.8C5.3 19.4 6.7 18 8.5 18H11V3c0-.6.4-1 1-1Zm0 18.8c.7 0 1.3-.5 1.4-1.2h-2.8c.1.7.7 1.2 1.4 1.2Z"/>
-          </svg>
-        </span>
-        Military Service
+  <!-- FLAGSHIP PROJECT: LAKE OF TEARS -->
+  <section class="home-section" id="lake-of-tears" aria-label="Lake of Tears Flagship Project">
+    <div class="lot-spotlight">
+      <div class="lot-top">
+        <div>
+          <div class="lot-brand-row">
+            <img src="{{ "/images/lake-of-tears-logo.png" | relative_url }}" alt="Lake of Tears logo" class="lot-logo">
+            <div>
+              <div class="lot-tagline">Flagship Open-Source Platform &middot; MIT License</div>
+              <h3>Lake of Tears</h3>
+            </div>
+          </div>
+
+          <p class="lot-desc">
+            The open-source, self-hosted Databricks alternative. One URL, one unified web shell, and one-command Kubernetes/Helm deployment combining S3-compatible storage, Apache Iceberg tables, a DuckDB SQL engine, embedded Airflow pipelines, Superset BI, native notebooks, and multi-provider AI semantic search.
+          </p>
+
+          <ul class="lot-features">
+            <li><strong>Apache Iceberg &amp; DuckDB core:</strong> Iceberg sort-on-write, automated sorted compaction DAGs, Parquet partitioning, and zero-server SQL queries directly over MinIO S3.</li>
+            <li><strong>Multi-provider AI &amp; RAG:</strong> Plug in Claude (Bedrock), OpenAI, Azure AI Foundry, Gemini, or local Ollama models for natural-language AI Query, Genie SQL assistance, agentic chunking, and DuckDB VSS vector search.</li>
+            <li><strong>Enterprise-ready out of the box:</strong> Multi-workspace catalog sharing, OIDC/Okta/Entra/Google SSO, Databricks-parity AES-256-GCM secret vault, scheduled multi-cloud backups, and unified TOON zero-disk CI/CD configuration.</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a class="btn btn-teal" href="{{ site.lake_of_tears_url }}" target="_blank" rel="noopener noreferrer">Visit thelakeoftears.com &#8599;</a>
+            <a class="btn btn-secondary" href="{{ site.lake_of_tears_repo }}" target="_blank" rel="noopener noreferrer">GitHub Repository &#8599;</a>
+            <a class="btn btn-secondary" href="{{ "/projects/" | relative_url }}#lake-of-tears">Architecture Deep Dive &rarr;</a>
+          </div>
+        </div>
+
+        <div class="lot-screenshot-frame">
+          <div class="lot-screenshot-bar">
+            <span class="lot-dot"></span>
+            <span class="lot-dot"></span>
+            <span class="lot-dot"></span>
+            <span class="lot-screenshot-url">lake.thelakeoftears.com</span>
+          </div>
+          <img src="{{ "/images/lake-of-tears-ui.jpg" | relative_url }}" alt="Lake of Tears unified workspace shell" class="lot-screenshot-img">
+        </div>
       </div>
-      <div class="home-service-body">
-        <strong>US Navy</strong> · Electronic Technician · 2001–2005
+
+      <div class="lot-pillars">
+        <div class="lot-pillar">
+          <div class="lot-pillar-title">Angler CLI &amp; Package Managers</div>
+          <p>Companion CLI (<a href="https://github.com/Lake-of-Tears/angler" target="_blank" rel="noopener noreferrer">Lake-of-Tears/angler</a>) with Homebrew and Scoop distribution for launching clusters, inspecting catalogs, and casting queries from the terminal.</p>
+        </div>
+        <div class="lot-pillar">
+          <div class="lot-pillar-title">TOON Declarative Ops</div>
+          <p>Token-Oriented Object Notation config compiles directly to Kubernetes Helm values over in-memory stdin streams — cutting config verbosity 40–60% with zero plaintext secrets written to disk.</p>
+        </div>
+        <div class="lot-pillar">
+          <div class="lot-pillar-title">Real-World Production Pipelines</div>
+          <p>Battle-tested running live Bronze/Silver/Gold financial reconciliation, supplier COGS ingestion, and multi-source operational analytics across REST, GraphQL, and Okta/SAML APIs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRACK RECORD -->
+  <section class="home-section" aria-label="Engineering Track Record">
+    <div class="section-header">
+      <div>
+        <div class="eyebrow">Proven Enterprise Delivery</div>
+        <h2>Background &amp; Track Record</h2>
+        <p class="section-subtitle">
+          15+ years delivering secure, high-throughput software in regulated industries — from federal platforms and Fortune 100 insurers to modern multi-model AI systems.
+        </p>
+      </div>
+      <a class="btn btn-secondary" href="{{ "/projects/" | relative_url }}">All Projects &amp; Repos &rarr;</a>
+    </div>
+
+    <div class="proof-grid">
+      <div class="proof-card">
+        <div class="proof-org">Avenera.ai</div>
+        <div class="proof-role">Lead AI Software Engineer</div>
+        <p>Architected Azure AI Foundry lifecycles, Databricks RAG pipelines, multi-model evaluations, and containerized Python MCP servers across enterprise SaaS tools.</p>
+      </div>
+      <div class="proof-card">
+        <div class="proof-org">Liberty Mutual &amp; Optum</div>
+        <div class="proof-role">Lead Software Engineer Architect</div>
+        <p>Built Azure event-driven insurance workflows and high-throughput HIPAA/EDI Kubernetes claims validation services processing millions of records.</p>
+      </div>
+      <div class="proof-card">
+        <div class="proof-org">USAC &amp; USPS (Federal)</div>
+        <div class="proof-role">Systems Architecture · Public Trust</div>
+        <p>Led backend architecture for multi-million-transaction federal eligibility and mail platforms under strict security controls; active Federal Public Trust Clearance (2024).</p>
+      </div>
+      <div class="proof-card">
+        <div class="proof-org">Penn State &amp; US Navy</div>
+        <div class="proof-role">M.S. in AI (4.0) · Veteran</div>
+        <p>Advancing graduate research in Deep Learning, NLP, and Predictive Analytics at Penn State following a B.S. in CS (Regis) and U.S. Navy Electronic Technician service.</p>
       </div>
     </div>
   </section>
 
   {{ content }}
 
+  <!-- WRITING -->
   {%- if site.posts.size > 0 -%}
-    <h2 class="post-list-heading">
-      {{ page.list_title | default: "Writing" }}
-    </h2>
+  <section class="home-section" aria-label="Technical Writing">
+    <div class="section-header">
+      <div>
+        <div class="eyebrow">Notes &amp; Architecture</div>
+        <h2>Technical Writing</h2>
+      </div>
+    </div>
+
     <ul class="post-list">
       {%- for post in site.posts -%}
         <li>
-          <a class="post-link" href="{{ post.url | relative_url }}">
+          <a class="post-card-link" href="{{ post.url | relative_url }}">
             <article class="post-card">
               <h3 class="post-card-title">{{ post.title | escape }}</h3>
               <p class="post-meta">
@@ -85,7 +250,7 @@ layout: default
               </p>
               {%- if post.excerpt -%}
                 <p class="post-excerpt">
-                  {{ post.excerpt | strip_html | normalize_whitespace | truncate: 140 }}
+                  {{ post.excerpt | strip_html | normalize_whitespace | truncate: 155 }}
                 </p>
               {%- endif -%}
             </article>
@@ -93,6 +258,20 @@ layout: default
         </li>
       {%- endfor -%}
     </ul>
+  </section>
   {%- endif -%}
-</div>
 
+  <!-- CLOSING CTA -->
+  <section class="cta-banner" aria-label="Contact">
+    <h2>Have an AI system, MCP integration, or data platform to ship?</h2>
+    <p>
+      I take on select fixed-scope builds, Lake of Tears deployments, and fractional AI engineering retainers through Qorksoft LLC. Send a quick note with what you're building and your timeline.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ site.qorksoft_url }}/#contact" target="_blank" rel="noopener noreferrer">Book Through Qorksoft &#8599;</a>
+      <a class="btn btn-secondary" href="mailto:{{ site.qorksoft_email }}">Email {{ site.qorksoft_email }}</a>
+      <a class="btn btn-secondary" href="{{ site.linkedin_url }}" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &#8599;</a>
+    </div>
+  </section>
+
+</div>

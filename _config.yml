@@ -1,27 +1,20 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-
 # Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
 title: Jerum Hubbert
-author: hubbertj
+author: Jerum Hubbert
 email: hubbertj@gmail.com
-description: >- # this means to ignore newlines until "baseurl:"
- A man who aspires to be the best he can!
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
-# twitter_username: jekyllrb
-github_username:  hubbertj
+qorksoft_email: sales@qorksoft.com
+qorksoft_url: "https://www.qorksoft.com"
+lake_of_tears_url: "https://thelakeoftears.com"
+lake_of_tears_repo: "https://github.com/Lake-of-Tears/lake-of-tears"
+linkedin_url: "https://www.linkedin.com/in/jerumhubbert"
+github_username: hubbertj
+description: >-
+  Senior AI Engineer, Software Architect, Founder of Qorksoft LLC, and creator of
+  Lake of Tears. Available for fractional AI engineering, custom agents, MCP
+  integrations, and self-hosted data lakehouses.
+baseurl: ""
+url: "https://hubbertj.github.io"
+
 # Build settings
 markdown: kramdown
 theme: minima
@@ -30,23 +23,21 @@ plugins:
 future: true
 
 header_pages:
-  - index.md
-  - about.md
+  - services.md
   - projects.md
+  - about.md
 
 # Include .well-known directory for Chrome DevTools and other services
 include:
   - .well-known
   - .well-known/**
 
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
+# Exclude from processing
 exclude:
   - Gemfile
   - Gemfile.lock
   - node_modules
-  - vendor/bundle/
+  - vendor/bundle
   - vendor/cache/
   - vendor/gems/
   - vendor/ruby/

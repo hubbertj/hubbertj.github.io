@@ -1,18 +1,38 @@
 <footer class="site-footer">
-    <div class="wrapper">
-        <h2 class="footer-heading">{{ site.title | escape }} {% if site.email %} | <a href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %}{% if site.github_username %} | {% include icon-github.html username=site.github_username %}{% endif %}</h2>
-        <div class="footer-col-wrapper">
-            <!-- <div class="footer-col footer-col-1">
-                <ul class="contact-list">
-                </ul>
-            </div>
-            <div class="footer-col footer-col-2">
-                <ul class="social-media-list">
-                </ul>
-            </div> -->
-            <div class="footer-col footer-col-12">
-                <p>{{ site.description | escape }}</p>
-            </div>
+  <div class="wrapper">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-title">{{ site.title | escape }}</div>
+        <p class="footer-brand-desc">
+          Senior AI Engineer &amp; Software Architect building production AI systems, agentic workflows, and self-hosted data lakehouses through <a href="{{ site.qorksoft_url }}" target="_blank" rel="noopener noreferrer">Qorksoft LLC</a>.
+        </p>
+      </div>
+
+      <div class="footer-col-group">
+        <div class="footer-col-block">
+          <div class="footer-col-title">Ventures &amp; Flagship</div>
+          <ul class="footer-links">
+            <li><a href="{{ site.qorksoft_url }}" target="_blank" rel="noopener noreferrer">Qorksoft LLC &#8599;</a></li>
+            <li><a href="{{ site.lake_of_tears_url }}" target="_blank" rel="noopener noreferrer">Lake of Tears &#8599;</a></li>
+            <li><a href="{{ site.lake_of_tears_repo }}" target="_blank" rel="noopener noreferrer">Lake of Tears GitHub &#8599;</a></li>
+          </ul>
         </div>
+
+        <div class="footer-col-block">
+          <div class="footer-col-title">Connect</div>
+          <ul class="footer-links">
+            <li><a href="mailto:{{ site.qorksoft_email }}">{{ site.qorksoft_email }}</a></li>
+            <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+            <li><a href="{{ site.linkedin_url }}" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a></li>
+            <li><a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener noreferrer">GitHub (@{{ site.github_username }}) &#8599;</a></li>
+          </ul>
+        </div>
+      </div>
     </div>
+
+    <div class="footer-bottom">
+      <span>&copy; {{ "now" | date: "%Y" }} Jerum Hubbert &middot; Philadelphia, PA &middot; US Navy Veteran</span>
+      <span>Contracting &amp; Advisory via <a href="{{ site.qorksoft_url }}" target="_blank" rel="noopener noreferrer">Qorksoft LLC</a></span>
+    </div>
+  </div>
 </footer>
