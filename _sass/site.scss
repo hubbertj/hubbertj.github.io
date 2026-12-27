@@ -129,6 +129,12 @@ h1, h2, h3, h4, h5 {
   gap: 1rem;
 }
 
+.site-header-inner::after,
+.site-header-inner::before {
+  display: none !important;
+  content: none !important;
+}
+
 .site-brand {
   display: inline-flex;
   align-items: center;
