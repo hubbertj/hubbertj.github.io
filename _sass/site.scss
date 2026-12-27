@@ -438,15 +438,23 @@ h1, h2, h3, h4, h5 {
 }
 
 .hero-title {
-  font-size: clamp(2.25rem, 4.2vw, 3.35rem);
+  font-size: clamp(2.4rem, 4.5vw, 3.6rem);
   font-weight: 800;
-  line-height: 1.08;
-  margin: 1.15rem 0 1rem;
+  line-height: 1.05;
+  margin: 1.1rem 0 0.45rem;
   color: var(--text-primary);
 }
 
+.hero-role-line {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 1.1rem;
+}
+
 .hero-gradient {
-  background: linear-gradient(95deg, #ffffff 0%, #c4b5fd 55%, #5eead4 100%);
+  background: linear-gradient(95deg, #e2e8f0 0%, #c4b5fd 50%, #5eead4 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
